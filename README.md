@@ -12,13 +12,13 @@ You can use the browser-based version without any installation:
 
 ## Features
 
-- **Visual Air-Gap Jump** – Transfer data using only a screen and a camera.
-- **Dual-Mode Acquisition** – Supports live webcam scanning and video/image file import.
-- **Lossless Reliability** – Uses MJPG 100% quality encoding and frame redundancy (duplicated Start/End frames).
-- **Smart Filtering** – Automatically validates media types (ignores non-image/video files).
-- **Real-Time Feedback** – Integrated UI log, progress bars, and visual QR detection markers.
-- **Drag & Drop** – Easy file handling with `TkinterDnD` integration.
-- **Auto-Dependency Management** – Checks and installs required Python libraries on startup.
+- **Visual Air-Gap Jump** - Transfer data using only a screen and a camera.
+- **Dual-Mode Acquisition** - Supports live webcam scanning and video/image file import.
+- **Lossless Reliability** - Uses MJPG 100% quality encoding and frame redundancy (duplicated Start/End frames).
+- **Smart Filtering** - Automatically validates media types (ignores non-image/video files).
+- **Real-Time Feedback** - Integrated UI log, progress bars, and visual QR detection markers.
+- **Drag & Drop** - Easy file handling with `TkinterDnD` integration.
+- **Auto-Dependency Management** - Checks and installs required Python libraries on startup.
 
 ---
 
